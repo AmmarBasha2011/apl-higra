@@ -1,0 +1,20 @@
+{
+  "name": "higra",
+  "package": "higra",
+  "version": "1.0.0",
+  "title": "مكتبة higra للغة APL",
+  "description": "مكتبة higra للغة APL. كلمات عربية للغة APL تلف حزمة higra.",
+  "entry": "higra_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "higra"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "higra"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-higra"
+}
